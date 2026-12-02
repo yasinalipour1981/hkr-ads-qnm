@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Quasinormal Modes of Hayward-Kalb-Ramond AdS Black Holes with a Cloud of Strings"
+type: software
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/yasinalipour1981/hkr-ads-qnm"
+authors:
+  - family-names: Alipour
+    given-names: Yasin
+    orcid: "https://orcid.org/0009-0001-2863-4924"
+    affiliation: "School of Mathematics and Computer Science, Damghan University"
+  - family-names: Pourgholi
+    given-names: Reza
+    orcid: "https://orcid.org/0000-0003-4111-5130"
+    affiliation: "School of Mathematics and Computer Science, Damghan University"
+keywords:
+  - quasinormal modes
+  - holographic thermalization
+  - Kalb-Ramond field
+  - Hayward black holes
+  - spectral methods
+  - inverse problems
+preferred-citation:
+  type: article
+  title: "Quasinormal Modes of Hayward-Kalb-Ramond AdS Black Holes with a Cloud of Strings: Exact Spectral Reduction, Holographic Thermalization and Parameter Inference"
+  authors:
+    - family-names: Alipour
+      given-names: Yasin
+      orcid: "https://orcid.org/0009-0001-2863-4924"
+    - family-names: Pourgholi
+      given-names: Reza
+      orcid: "https://orcid.org/0000-0003-4111-5130"
+  journal: "Journal of Holography Applications in Physics"
+  status: submitted
+  year: 2026
